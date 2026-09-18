@@ -16,7 +16,7 @@
 
 
 
-A Flutter extension that formats `DateTime?` values into **human-friendly, context-aware timestamps** — the way notification apps, chat apps, and social feeds actually show time.
+A Flutter extension that formats `DateTime?` values into **human-friendly, context-aware timestamps**.
 
 Unlike packages that say *"48 hours ago"* or *"7 days ago"* forever, `flutter_timeago_pro` adapts intelligently based on how far in the past **or future** the date is:
 
@@ -68,7 +68,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_timeago_pro: ^3.0.8
+  flutter_timeago_pro: ^3.0.9
 ```
 
 Then run:
