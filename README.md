@@ -21,14 +21,26 @@ A Flutter extension that formats `DateTime?` values into **human-friendly, conte
 Unlike packages that say *"48 hours ago"* or *"7 days ago"* forever, `flutter_timeago_pro` adapts intelligently based on how far in the past **or future** the date is:
 
 <p align="center">
-  <img src="doc/3.png" width="32%" alt="Preview 1" />
-  <img src="doc/4.png" width="33%" alt="Preview 2" />
-  <img src="doc/2.png" width="32%" alt="Preview 3" />
+  <img src="doc/2.png" width="49%" alt="Preview 1" />
+  <img src="doc/4.png" width="49%" alt="Preview 2" />
+  <!-- <img src="doc/2.png" width="32%" alt="Preview 3" /> -->
 
 </p>
 
 
+<!-- <p align="center">
+  <!-- <img src="doc/3.png" width="49%" alt="Preview 1" />
+  <img src="doc/4.png" width="49%" alt="Preview 2" /> -->
+  <!-- <img src="doc/2.png" width="99%" alt="Preview 3" /> -->
+
+<!-- </p> -->
+
+## Why `this` package?
+
+Those packages are great but they keep emitting relative phrases (`"2 days ago"`, `"a week ago"`) no matter how old the date is. For notifications, chat bubbles, or feed items, showing *"a month ago"* is less useful than showing the actual date. `flutter_timeago_pro` switches to absolute dates exactly when relative labels stop being helpful.
 <div align="center">
+
+
 
 | Age/Time | Output | Output when `showTimeForOveraged: false` |
 |:---:|:---:|:---:|
@@ -48,9 +60,7 @@ Unlike packages that say *"48 hours ago"* or *"7 days ago"* forever, `flutter_ti
 
 
 
-## Why not `timeago` or `jiffy`?
 
-Those packages are great but they keep emitting relative phrases (`"2 days ago"`, `"a week ago"`) no matter how old the date is. For notifications, chat bubbles, or feed items, showing *"a month ago"* is less useful than showing the actual date. `flutter_timeago_pro` switches to absolute dates exactly when relative labels stop being helpful.
 
 ## Getting started
 
@@ -58,7 +68,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_timeago_pro: ^3.0.7
+  flutter_timeago_pro: ^3.0.8
 ```
 
 Then run:
