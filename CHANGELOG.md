@@ -1,3 +1,7 @@
+## 3.0.10
+
+* Updated documentation
+
 ## 3.0.9
 
 * Re-trigger analysis pipeline re-run

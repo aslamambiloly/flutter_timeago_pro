@@ -1,5 +1,3 @@
-# flutter_timeago_pro
-
 <p align="center">
   <a href="https://pub.dev/packages/flutter_timeago_pro"><img src="https://img.shields.io/pub/v/flutter_timeago_pro.svg" alt="pub version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
@@ -68,7 +66,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_timeago_pro: ^3.0.9
+  flutter_timeago_pro: ^3.0.10
 ```
 
 Then run:
